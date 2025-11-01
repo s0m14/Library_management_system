@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/org/example/Main.java" value="c9c9e340-e67a-4f11-9cd1-c68e3d671337" />
+    <file url="file://$PROJECT_DIR$/src/main/java/org/example/dao/UserImpl.java" value="c9c9e340-e67a-4f11-9cd1-c68e3d671337" />
+  </component>
+</project>
